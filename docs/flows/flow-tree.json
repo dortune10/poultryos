@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "projectName": "PoultryManager OS",
+    "version": "1.0.0",
+    "uiProfile": "PoultryManager Core (Sovereign AgTech)",
+    "screenCount": 85,
+    "lastUpdated": "2026-04-01"
+  },
+  "flows": [
+    {
+      "id": "onboarding",
+      "name": "User Onboarding & KYC",
+      "screens": ["mob-onboard-vision-promo", "mob-onboard-finance-promo", "mob-auth-phone-entry", "mob-auth-otp-verify"]
+    },
+    {
+      "id": "daily-ops",
+      "name": "Daily Farm Operations",
+      "screens": ["mob-ops-landing", "mob-ops-scan-initial", "mob-ops-scan-review", "mob-ops-entry-field"]
+    },
+    {
+      "id": "finance",
+      "name": "Sovereign Credit & Lending",
+      "screens": ["mob-fin-dashboard", "mob-fin-loan-apply", "mob-fin-kyc-verify", "mob-fin-bank-link"]
+    },
+    {
+      "id": "management",
+      "name": "Farm Management (Web Portal)",
+      "screens": ["web-mgmt-flock-batches", "web-mgmt-flock-detail", "web-mgmt-pen-overview"]
+    }
+  ]
+}

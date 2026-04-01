@@ -1,0 +1,48 @@
+{
+  "$schema": "../schemas/invokes.schema.json",
+  "version": "1.0.0",
+  "generatedAt": "2026-04-01T12:00:00Z",
+  "generatedBy": "step-13-skillpack-generator",
+  "patterns": {
+    "**/components/**": {
+      "primary": "@frontend-engineer",
+      "fallback": "@senior-architect",
+      "validators": [".sigma/tools/lint.sh"],
+      "skills": ["frontend-aesthetics"]
+    },
+    "**/app/**/page.tsx": {
+      "primary": "@frontend-engineer",
+      "fallback": "@ux-director",
+      "validators": [".sigma/tools/lint.sh"],
+      "skills": ["frontend-aesthetics"]
+    },
+    "**/api/**": {
+      "primary": "@lead-architect",
+      "fallback": "@senior-architect",
+      "validators": [".sigma/tools/typecheck.sh"],
+      "skills": ["backend-engineering"]
+    },
+    "**/actions/**": {
+      "primary": "@lead-architect",
+      "fallback": "@backend-engineering",
+      "validators": [".sigma/tools/typecheck.sh"],
+      "skills": ["backend-engineering"]
+    },
+    "**/*.test.*": {
+      "primary": "@qa-engineer",
+      "fallback": "@senior-qa",
+      "validators": [".sigma/tools/typecheck.sh"],
+      "skills": ["quality-gates"]
+    }
+  },
+  "taskTypes": {
+    "UI-*": "@frontend-engineer",
+    "API-*": "@senior-architect",
+    "DB-*": "@senior-architect",
+    "TEST-*": "@qa-engineer"
+  },
+  "defaultSkills": [
+    "systematic-debugging",
+    "quality-gates"
+  ]
+}

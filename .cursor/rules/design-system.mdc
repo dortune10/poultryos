@@ -1,0 +1,21 @@
+---
+description: Enforces OKLCH colors, Inter tokens, and Sovereign Satin component standards.
+globs:
+  - "components/**/*.tsx"
+  - "app/**/*.css"
+alwaysApply: true
+---
+# Design System Standards: PoultryManager OS
+
+## Color Space: OKLCH
+- **DO NOT** use Hex or HSL. All colors MUST use OKLCH for perceptual uniformity in both Light and Dark modes.
+- Primary: `oklch(62% 0.17 145)` (Lush Green).
+- Background: `oklch(25% 0.02 240)` (Sovereign Slate).
+
+## Typography: Inter Variable
+- Header 1: `text-4xl font-bold tracking-tight`.
+- Monospace: Use **Geist Mono** for any financial/production tables.
+
+## Motion & Effects
+- Any "Thinking" state must use the **Sovereign Shimmer** effect.
+- Any background sync must be indicated per the `docs/states/MOBILE-STATES.md` guidelines.

@@ -1,0 +1,17 @@
+---
+description: Enforces SQLite local-save and Background Sync resilience standards.
+globs:
+  - "apps/mobile/**/*.ts"
+  - "services/sync/**/*.ts"
+alwaysApply: true
+---
+# Offline-First Standards: PoultryManager OS
+
+## The Local Gate (Pen Mode)
+- All records recorded in the poultry house MUST be written to **SQLite** locally before attempting a cloud sync.
+- SQLite Store: Use `drizzle-orm` for Expo integration.
+
+## Sync Policy
+- Use `expo-task-manager` for background synchronization.
+- Conflict Strategy: **Latest Write Wins** (LWW) with server-side audit logging.
+- Status Indicator: Use the "Sync Banner" per the states documentation.

@@ -1,0 +1,19 @@
+---
+description: Enforces Batches, Records, and Sovereign Score database integrity.
+globs:
+  - "supabase/migrations/**/*.sql"
+  - "lib/db/**/*.ts"
+alwaysApply: true
+---
+# Database Standards: PoultryManager OS
+
+## The Batch Master
+- Every `record` (Mortality, Feed, Water) MUST hold a foreign key to a `batch_id`.
+- Orphaned records (no batch) are PROHIBITED for data veracity [O3].
+
+## Financial Integrity
+- The `finances` table is **IMMUTABLE**—no direct deletions.
+- Any change to the ledger MUST include a `meta_confidence` attribute (Manual vs AI).
+
+## Score Audit
+- Historical updates to the `scores` table MUST capture the `prev_val`, `delta`, and `signals_analyzed`.

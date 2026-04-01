@@ -1,0 +1,22 @@
+---
+description: Enforces "Sovereign Satin" design guidelines and project anchors.
+globs:
+  - "components/**/*.tsx"
+  - "app/**/*.css"
+alwaysApply: true
+---
+# Frontend Skill Overlay: PoultryManager OS
+
+## Project Anchors
+- **Primary Design System:** `docs/design/DESIGN-SYSTEM.md`
+- **State Specifications:** `docs/states/STATE-SPEC.md`
+- **Component Manifest:** `docs/implementation/VERTICAL-SLICE-VALIDATION.md`
+
+## Project Non-Negotiables
+- **Color Enforcement:** Use only OKLCH space (OKLCH 62% 0.17 145).
+- **Zero-Slop UI:** No generic loading skeletons; use the "Sovereign Shimmer" or themed indicators.
+- **Precedence:** Project design tokens OVERRIDE generic Tailwind default suggestions.
+
+## Ralph Loop Integration
+- **Assignee:** `@frontend-engineer`
+- **Validator:** `.sigma/tools/lint.sh`

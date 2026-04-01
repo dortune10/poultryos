@@ -1,0 +1,33 @@
+{
+  "offer_name": "PoultryManager OS Pro",
+  "tiers": {
+    "starter": {
+      "name": "Starter",
+      "price": 2500,
+      "ai_vision_limit": 5,
+      "health_alerts": "basic",
+      "credit_scoring": false
+    },
+    "pro": {
+      "name": "Pro",
+      "price": 7500,
+      "ai_vision_limit": -1,
+      "health_alerts": "priority",
+      "credit_scoring": "monthly"
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": 25000,
+      "ai_vision_limit": -1,
+      "health_alerts": "emergency",
+      "credit_scoring": "weekly",
+      "multi_farm": true
+    }
+  },
+  "guarantee": {
+    "type": "conditional",
+    "trigger": "first_score_30d",
+    "refund": "100%",
+    "bonus_on_fail": "3 months free"
+  }
+}

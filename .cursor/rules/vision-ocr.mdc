@@ -1,0 +1,16 @@
+---
+description: Enforces AI Vision extraction and safety gate standards.
+globs:
+  - "api/vision/**/*.ts"
+  - "functions/vision/**/*.ts"
+alwaysApply: true
+---
+# Vision Agent Standards: PoultryManager OS
+
+## Confidence Gates
+- All extractions with **Confidence < 0.85** MUST be flagged as `low_confidence`.
+- User MUST review and save low-confidence records manually—no auto-writing to the production ledger.
+
+## Data Schema
+- AI payloads MUST follow: `{ vendor, amount, date, category, confidence }`.
+- Any currency values extracted must be stored as **NGN (Naira)** for Phase 1.

@@ -1,0 +1,27 @@
+{
+  "project_name": "PoultryManager OS",
+  "version": "1.0",
+  "stack": {
+    "frontend_web": "Next.js 15 (App Router, TailwindCSS, Lucide React)",
+    "frontend_mobile": "Expo 51 (React Native, NativeWind, SQLite local cache)",
+    "backend": "Supabase (PostgreSQL, Edge Functions (Deno), Storage)",
+    "database": "PostgreSQL with pgvector (for disease similarity search)",
+    "auth": "Supabase Auth (Mobile OTP + Email/Password)",
+    "payments": {
+      "provider": "paystack",
+      "model": "subscription",
+      "tiers": ["starter", "pro", "enterprise"],
+      "currency": "NGN"
+    },
+    "ai_vision": "OpenAI GPT-4o Vision (Log Extraction)",
+    "ai_inference": "TensorFlow Lite (On-device Disease Scan) + Supabase Edge Fallback",
+    "communications": "Africa's Talking (USSD/SMS), Twilio (WhatsApp API)",
+    "deployment": "Vercel (Web), Expo EAS (Mobile)",
+    "monorepo_tool": "Turborepo"
+  },
+  "pricing": {
+    "starter": { "monthly": 2500, "annual": 25000 },
+    "pro": { "monthly": 7500, "annual": 75000 },
+    "enterprise": { "monthly": 25000, "annual": 250000 }
+  }
+}

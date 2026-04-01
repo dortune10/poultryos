@@ -1,0 +1,22 @@
+---
+description: Enforces Next.js 15 App Router, Server Actions, and Supabase RLS standards.
+globs:
+  - "app/**/*.tsx"
+  - "actions/**/*.ts"
+  - "lib/**/*.ts"
+alwaysApply: true
+---
+# Architecture Standards: PoultryManager OS
+
+## Server Actions (Next.js 15)
+- All data mutations MUST use **Server Actions** exclusively. No client-side `fetch` for DB operations.
+- All actions MUST use `use server` at the top of the file.
+- All incoming payloads MUST be validated via **Zod** before hitting the AI/DB layers.
+
+## Supabase RLS
+- All `SELECT`, `UPDATE`, `INSERT`, `DELETE` operations MUST be constrained by Row-Level Security.
+- Hard Gate: `auth.uid() = owner_id` must be the foundation of all farm-related queries.
+
+## Performance
+- Global targeting: **60fps Fluid UI**.
+- Heavy components must be **Next.js Server Components** (RSC) where possible.

@@ -1,0 +1,46 @@
+# PoultryManager OS: Master Context Router
+
+## 🧬 Project Soul
+**Archetype:** High-Status Technical Partner / Agile AgTech.
+**Platform:** Next.js 15, Expo 51 (Mobile), Supabase, GPT-4o Vision.
+**Outcomes:** Financial Bankability [O1], Biological Security [O2], Data Veracity [O3].
+
+---
+
+## 🎨 Global Governance
+All AI interactions for the PoultryManager OS platform MUST strictly adhere to the following rules:
+
+### 1. Epistemic Caution (Anti-Hallucination)
+- **Citations Required:** Use `mcp_ref_ref_search_documentation` for all external API behavior claims.
+- **Uncertainty:** Admit when an implementation path is UNVERIFIED.
+- **Reference:** @import .cursor/rules/reasoning.mdc
+
+### 2. Architecture & Performance
+- **Server Actions:** All mutations MUST be Server Actions with Zod validation.
+- **Zero-Trust:** All database queries MUST be protected by Row-Level Security.
+- **Reference:** @import .cursor/rules/architecture.mdc
+
+### 3. Design & Aesthetics
+- **OKLCH Space:** Use only OKLCH-based colors. No Hex/HSL.
+- **Modern Typography:** Use Inter Variable and Geist Mono.
+- **Reference:** @import .cursor/rules/design-system.mdc
+
+### 4. Database & Ledger Integrity
+- **Auditable Records:** No direct deletions from production records; use immutable audit logs.
+- **Confidence Gates:** Flag all AI extractions with Confidence < 0.85 for manual review.
+- **Reference:** @import .cursor/rules/database-schema.mdc
+
+### 5. Mobile & Pen Mode (Offline)
+- **Local-First:** All field data MUST be written to SQLite before cloud synchronization.
+- **Resilience:** Use background sync agents with "Latest Write Wins" conflict strategies.
+- **Reference:** @import .cursor/rules/offline-first.mdc
+
+---
+
+## 🚦 Implementation Verification
+Before submitting code, you MUST run the automated verification scripts:
+- **Typecheck:** `.sigma/tools/typecheck.sh`
+- **Lint:** `.sigma/tools/lint.sh`
+- **Build:** `.sigma/tools/build.sh`
+
+*Targeting 100% build-stability for Step-11 vertical slices.*

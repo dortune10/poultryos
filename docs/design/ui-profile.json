@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/ui-profile.schema.json",
+  "id": "poultrymanager-core",
+  "name": "PoultryManager Core (Sovereign AgTech)",
+  "version": "1.0.0",
+  "preset": "cool-professional",
+  "description": "High-trust, AgTech interface with soft-depth surfaces and green growth accents.",
+  "dials": {
+    "radius": "soft",
+    "density": "comfortable",
+    "accentIntensity": "lush",
+    "motionIntensity": "snappy",
+    "coolLayer": "on"
+  },
+  "layout": {
+    "pagePaddingPx": { "base": 16, "lg": 32 },
+    "sidebarWidthPx": { "expanded": 280, "collapsed": 80 }
+  },
+  "tokens": {
+    "surfaces": {
+      "base": "oklch(0.985 0 0)",
+      "raised": "oklch(0.95 0 0)",
+      "elevated": "oklch(0.90 0 0)",
+      "specularHighlight": "hsl(140 50% 90% / 5%)"
+    },
+    "text": {
+      "primary": "oklch(0.145 0 0)",
+      "secondary": "oklch(0.45 0 0)",
+      "muted": "oklch(0.65 0 0)"
+    },
+    "borders": {
+      "subtle": "oklch(0 0 0 / 10%)",
+      "hover": "oklch(140 0.1 50% / 20%)"
+    }
+  },
+  "effects": {
+    "hoverDepth": { "enabled": true, "translateY": -2, "shadow": "md" }
+  },
+  "motion": {
+    "durationsMs": { "fast": 150, "normal": 250, "slow": 350 },
+    "springs": {
+      "snappy": { "stiffness": 400, "damping": 30 },
+      "smooth": { "stiffness": 300, "damping": 25 }
+    }
+  },
+  "rules": {
+    "maxAccentColorsPerScreen": 2,
+    "minTouchTarget": "44px",
+    "maxBouncePerInteraction": 1
+  },
+  "bannedPatterns": [
+    "emoji-icons",
+    "always-on-glow-everywhere",
+    "glassmorphism-default"
+  ]
+}

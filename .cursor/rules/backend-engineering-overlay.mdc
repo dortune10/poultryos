@@ -1,0 +1,22 @@
+---
+description: Enforces PRD-first implementation and Server Action standards.
+globs:
+  - "actions/**/*.ts"
+  - "app/api/**/*.ts"
+alwaysApply: true
+---
+# Backend Skill Overlay: PoultryManager OS
+
+## Project Anchors
+- **Core PRDs:** `docs/prds/` (Always read before implementation)
+- **API Standards:** `docs/technical/TECHNICAL-SPEC.md`
+- **Security Protocols:** `docs/technical/REASONING.mdc` (Supabase RLS)
+
+## Project Non-Negotiables
+- **Vertical Slices:** Every backend task MUST satisfy its database and API requirements in a single deployment.
+- **Pattern:** Use the "Result Type" pattern for all server action returns `{ data, error }`.
+- **Precedence:** PRD acceptance criteria OVERRIDE generic implementation patterns.
+
+## Ralph Loop Integration
+- **Assignee:** `@lead-architect`
+- **Validator:** `.sigma/tools/typecheck.sh`
